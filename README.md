@@ -13,7 +13,7 @@ This project is a simple Flask web application that fetches stock data using the
 
 ## Requirements
 
-- Python 3.x
+- Python 3.9 or later (tested on Python 3.9.6)
 - Flask
 - yfinance
 - jQuery
@@ -23,14 +23,14 @@ This project is a simple Flask web application that fetches stock data using the
 1. Clone the repository:
 
     ```bash
-    git clone https://github.com/ramez08/Finance-App.git
+    git clone https://github.com/Ramez-Ibrahim/Finance-App.git
     cd Finance-App
     ```
 
 2. Install the required Python packages:
 
     ```bash
-    pip install Flask yfinance
+    python -m pip install -r requirements.txt
     ```
 
 ## Usage
